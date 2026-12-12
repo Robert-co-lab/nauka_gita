@@ -25,3 +25,4 @@ function sredniaWazona(array $liczby, array $wagi): float {
 
     return $sumaIloczynow / $sumaWag;
 }
+echo sredniaWazona([7, 3], [9, 1]);
